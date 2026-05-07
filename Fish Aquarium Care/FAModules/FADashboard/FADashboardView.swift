@@ -6,15 +6,6 @@
 
 import SwiftUI
 
-struct Task {
-    var id = UUID()
-    var type: EventType
-}
-
-enum EventType {
-    case waterChange
-}
-
 struct FADashboardView: View {
     @ObservedObject var viewModel: FADashboardViewModel
     private enum DashboardViewState {
